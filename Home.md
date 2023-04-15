@@ -17,4 +17,5 @@ Step 1:
 * Build a robot that has the 2 basic movement movement capabilities (move F/B, turn R/L).
 
 ## Remote Control:
-* Control an LED remotely would be the first step
+* Connecting to the RPi remotely is something I've already done (VNC) as part of basic interface.
+* Need to be able to control it from the keyboard in the style of a computer game.
