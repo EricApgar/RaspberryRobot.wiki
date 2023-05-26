@@ -19,3 +19,7 @@ Step 1:
 ## Remote Control:
 * Connecting to the RPi remotely is something I've already done (VNC) as part of basic interface.
 * Need to be able to control it from the keyboard in the style of a computer game.
+
+$word$
+
+\$word$
