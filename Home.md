@@ -22,4 +22,4 @@ Step 1:
 
 $word$
 
-\$\word\$\
+\$$word\$$
